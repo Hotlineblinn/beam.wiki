@@ -11,5 +11,8 @@ Welcome to the beam wiki!
 
 # 자료 확인 필요
 
+# 일정
+ - [[Meetup]]
+
 
 [[matsim_plugin]]
