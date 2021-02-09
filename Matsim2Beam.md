@@ -3,7 +3,7 @@
 * 아래의 단계는 git branch 'v0.7.0_conversion' 을 체크아웃 받아서 단계별로 커밋된 내용을 확인하면
 단계별로 어떤 부분이 수정됐는지 확인할 수 있습니다
 
-![소스트리](https://www.dropbox.com/s/jx7f9c31q6i7xe8/sourcetree.png?dl=1)
+![소스트리](https://nezah.synology.me:12009/fbsharing/82toKJvK)
 
 1. 시나리오 디렉토리 생성 (e.g : test/input/blinn)
 
