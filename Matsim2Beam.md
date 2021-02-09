@@ -3,7 +3,7 @@
 * 아래의 단계는 git branch 'v0.7.0_conversion' 을 체크아웃 받아서 단계별로 커밋된 내용을 확인하면
 단계별로 어떤 부분이 수정됐는지 확인할 수 있습니다
 
-![소스트리](https://nezah.synology.me:12009/fbsharing/82toKJvK)
+![sourcetree](https://user-images.githubusercontent.com/1646591/107394320-18e98180-6b3f-11eb-9276-3032ce794c73.png)
 
 1. 시나리오 디렉토리 생성 (e.g : test/input/blinn)
 
@@ -44,18 +44,18 @@ Open command line in beam root directory and run the following command, replace 
 2. 두번째 방법 (IntelliJ 에서 직접 실행)
  * src/main/scala/beam/utils/matsim_conversion/MatsimConversionTool.scala 파일 오른쪽 클릭 후 Run
 
-![img](https://www.dropbox.com/s/pdlpaqke9p3cdc7/conversion01.png?dl=1)
+![conversion01](https://user-images.githubusercontent.com/1646591/107394311-16872780-6b3f-11eb-8b2e-f0fe33d1b071.png)
 
  * 한번 실행이 된 다음에 오른쪽 상단의 'MatsimConversionTool' 펼치고 'Edit Configurations...' 클릭
 
-![img](https://www.dropbox.com/s/4z1breb4e39hsaw/conversion02.png?dl=1)
+![conversion02](https://user-images.githubusercontent.com/1646591/107394314-17b85480-6b3f-11eb-86e3-d1e3c18e67b3.png)
 
  * Program arguments 항목에 test/input/blinn/blinn.conf 입력 후 OK
 
-![img](https://www.dropbox.com/s/9gdlxd5ti0fjio3/conversion03.png?dl=1)
+![conversion03](https://user-images.githubusercontent.com/1646591/107394316-17b85480-6b3f-11eb-85a4-74abc698bdf4.png)
 
  * 실행 버튼으로 실행 후 blinn 디렉토리에 새롭게 생성된 파일 확인(TAZ 생성시 오류가 나지만 나머지는 정상 생성됨)
 
-![img](https://www.dropbox.com/s/kz8lxr8gkqfgw5u/conversion04.png?dl=1)
+![conversion04](https://user-images.githubusercontent.com/1646591/107394317-1850eb00-6b3f-11eb-97fd-49a64169f31b.png)
 
-![img](https://www.dropbox.com/s/jahfu929pzvt45t/conversion05.png?dl=1)
+![conversion05](https://user-images.githubusercontent.com/1646591/107394319-1850eb00-6b3f-11eb-80e4-3747b8e6d4e1.png)
