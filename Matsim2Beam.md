@@ -1,6 +1,6 @@
 # 가장 최소한의 설정으로 변환해보기
 
-* 아래의 단계는 git branch 'v0.7.0_conversion' 을 체크아웃 받아서 단계별로 커밋된 내용을 확인하면
+* 아래의 단계는 git branch 'v0.7.0_base' HEAD(ce14cc4) 을 체크아웃 받아서 단계별로 커밋된 내용을 확인하면
 단계별로 어떤 부분이 수정됐는지 확인할 수 있습니다
 
 ![sourcetree](https://user-images.githubusercontent.com/1646591/107394320-18e98180-6b3f-11eb-9276-3032ce794c73.png)
