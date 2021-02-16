@@ -4,7 +4,9 @@ Welcome to the beam wiki!
 ```
 network data = coordinate system 변경 - 좌표 일치하도록
 
-서울시 강남구 압구정동 및 신사동 설문 데이터 = 집 좌표 따기 
+서울시 강남구 통행관련 설문 데이터
+파이썬으로 필터링 중에 있습니다 
+
 ```
 
 # 완료된 내용
