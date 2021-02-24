@@ -2,7 +2,7 @@ Welcome to the beam wiki!
 
 # 작업할 내용
 ```
-
+-설문조사 데이터 통행 계획 정리하기 -population,xml에 필요한 plan 
 
 ```
 
